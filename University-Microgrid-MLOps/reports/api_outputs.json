@@ -1,0 +1,37 @@
+[
+  {
+    "status_code": 200,
+    "response": {
+      "record_id": "demo_1",
+      "estimated_peak_net_demand_kw": 428.05,
+      "unit": "kW"
+    }
+  },
+  {
+    "status_code": 200,
+    "response": {
+      "record_id": "demo_2",
+      "estimated_peak_net_demand_kw": 177.37,
+      "unit": "kW"
+    }
+  },
+  {
+    "status_code": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "ac_utilization"
+          ],
+          "msg": "Input should be less than or equal to 100",
+          "input": 101,
+          "ctx": {
+            "le": 100.0
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,4 @@
+record_id,building_occupancy,laboratory_utilization,ambient_temperature,ac_utilization,server_load,expected_solar_output,battery_discharge_plan,working_day
+v1_0000,83.0,44.0,42.0,80.0,28.0,46.0,76.0,1
+v1_0001,22.0,45.0,28.0,93.0,72.0,165.0,44.0,0
+v1_0002,82.0,6.0,41.0,84.0,81.0,6.0,97.0,0

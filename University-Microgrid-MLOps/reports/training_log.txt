@@ -1,0 +1,17 @@
+/mnt/data/University-Microgrid-MLOps/src/train.py:122: UserWarning: MLflow tracking skipped; install/start MLflow to enable registry: No module named 'mlflow'
+  warnings.warn(f"MLflow tracking skipped; install/start MLflow to enable registry: {exc}")
+               model feature_set      rmse       mae       r2
+    Ridge_engineered  engineered 19.379837 15.374124 0.961200
+           Ridge_raw         raw 20.330519 16.060747 0.957300
+HistGradientBoosting  engineered 25.813494 20.382389 0.931163
+    ExtraTrees_tuned  engineered 30.256807 23.877347 0.905425
+          ExtraTrees  engineered 31.481513 24.867381 0.897614
+        RandomForest  engineered 35.787431 28.679197 0.867690
+\nLocked test metrics:\n data_version     model      rmse       mae       r2
+          V1  selected 18.618575 14.987197 0.965643
+          V1 Ridge_raw 20.343389 16.414213 0.958983
+          V2  selected 18.771050 15.281020 0.943626
+          V2 Ridge_raw 19.786341 16.464232 0.937363
+      POOLED  selected 18.669538 15.085138 0.962622
+      POOLED Ridge_raw 20.159416 16.430886 0.956418
+\nSelected: Ridge_engineered

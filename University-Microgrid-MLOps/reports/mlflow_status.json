@@ -1,0 +1,5 @@
+{
+  "status": "not_executed_in_build_environment",
+  "reason": "MLflow package is not installed in this runtime",
+  "how_to_generate": "pip install -r requirements.txt; python src/train.py; inspect mlruns or configured MLflow tracking server"
+}

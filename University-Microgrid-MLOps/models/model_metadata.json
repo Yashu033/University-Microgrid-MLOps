@@ -1,0 +1,54 @@
+{
+  "selected_model": "Ridge_engineered",
+  "selection_metric": "validation RMSE (pooled V1+V2)",
+  "selected_parameters": {},
+  "validation_results": [
+    {
+      "model": "Ridge_raw",
+      "feature_set": "raw",
+      "rmse": 20.330518898841717,
+      "mae": 16.06074749654209,
+      "r2": 0.9573000172915801
+    },
+    {
+      "model": "Ridge_engineered",
+      "feature_set": "engineered",
+      "rmse": 19.379836736189972,
+      "mae": 15.374123855491591,
+      "r2": 0.9612000647731995
+    },
+    {
+      "model": "RandomForest",
+      "feature_set": "engineered",
+      "rmse": 35.78743128001838,
+      "mae": 28.679196548054954,
+      "r2": 0.8676902567610643
+    },
+    {
+      "model": "ExtraTrees",
+      "feature_set": "engineered",
+      "rmse": 31.481513046278614,
+      "mae": 24.8673814824074,
+      "r2": 0.8976136722828666
+    },
+    {
+      "model": "HistGradientBoosting",
+      "feature_set": "engineered",
+      "rmse": 25.813494140029384,
+      "mae": 20.382388822238855,
+      "r2": 0.9311626152186574
+    },
+    {
+      "model": "ExtraTrees_tuned",
+      "feature_set": "engineered",
+      "rmse": 30.25680663696931,
+      "mae": 23.877346550000027,
+      "r2": 0.9054248688766081
+    }
+  ],
+  "data_versions": [
+    "V1",
+    "V2"
+  ],
+  "split_seed": 21
+}
